@@ -1,4 +1,4 @@
-**To ensure a clean codebase, there are a few guidelines you have to follow when contributing.**
+## To ensure a clean codebase, there are a few guidelines you have to follow when contributing.
 
 # Commits
 
