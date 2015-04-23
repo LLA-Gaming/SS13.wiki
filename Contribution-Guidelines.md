@@ -6,7 +6,7 @@ Every commit message should be concise in what effect it has on the codebase.
 
 For example:
 
->_Fixed being unable to take out the magazine from the ep90._
+>_Fixed being unable to take out the magazine out of the ep90._
 
 instead of:
 
