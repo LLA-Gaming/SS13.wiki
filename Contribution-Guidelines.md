@@ -15,4 +15,4 @@ instead of:
 # Pull Requests
 
 * Squash your commits.
-* Seperate pull requests for seperate features.
+* Make seperate pull requests for seperate features.
