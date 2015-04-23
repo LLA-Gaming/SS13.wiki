@@ -14,6 +14,13 @@ instead of:
 
 # Pull Requests
 
+THIS FORMAT:
+
 As a general rule, all commits in a pull request should be **squashed**, with each commit message being in the final commit.
 
-Preferably, your working branch is named something fitting. (ex: Bugfixes instead of Branch12312313blabla)
+OR THIS: (second)
+
+* Squash your commits.
+* 
+
+Preferably, your working branch is named something fitting. (ex: Bugfixes instead of Branch1)
