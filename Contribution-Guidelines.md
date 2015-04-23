@@ -6,6 +6,6 @@ Not following these guidelines results in the denial of your pull request.
 
 # Pull Requests
 
-* Squash your commits.
+* **Squash** your commits.
 * Make seperate pull requests for seperate features.
 * Name your pull requests appropriately.
