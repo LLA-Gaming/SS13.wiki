@@ -2,7 +2,7 @@
 
 # Commits
 
-Every commit message should be concise in what effect it has on the codebase.
+Every commit message should be **concise **in what effect it has on the codebase.
 
 For example:
 
