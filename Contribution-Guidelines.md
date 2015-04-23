@@ -6,8 +6,8 @@ Every commit message should be concise in what effect it has on the codebase.
 
 For example:
 
->"_Fixed being unable to take out the magazine from the ep90._"
-instead of:  
+>"_Fixed being unable to take out the magazine from the ep90._"<br>
+instead of:<br>  
 >"_ep90 fixes._".
 
 # Pull Requests
