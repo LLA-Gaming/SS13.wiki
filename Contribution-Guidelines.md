@@ -6,9 +6,9 @@ Every commit message should be concise in what effect it has on the codebase.
 
 For example:
 
->"_Fixed being unable to take out the magazine from the ep90_" 
+>"_Fixed being unable to take out the magazine from the ep90._"
 instead of:  
->"_ep90 fixes_".
+>"_ep90 fixes._".
 
 # Pull Requests
 All commits in a pull request should be **squashed**.
