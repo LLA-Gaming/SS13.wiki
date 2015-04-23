@@ -1,4 +1,4 @@
-Not following these guidelines results in the denial of
+Not following these guidelines results in the denial of your pull request.
 
 # Commits
 
