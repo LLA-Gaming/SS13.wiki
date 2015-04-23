@@ -2,7 +2,7 @@ Not following these guidelines results in the denial of your pull request.
 
 # Commits
 
-* Make **Concise** commmit messages.
+* Make **concise** commmit messages.
 
 # Pull Requests
 
