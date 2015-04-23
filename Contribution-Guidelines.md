@@ -16,3 +16,4 @@ instead of:
 
 * Squash your commits.
 * Make seperate pull requests for seperate features.
+* Name your pull requests appropriately.
