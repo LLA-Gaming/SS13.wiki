@@ -4,7 +4,7 @@ The Map Merger tools presently only work for windows as they utilize .bat files.
 
 If you have difficulty using these tools, ask for help in #ls13_open_dev
 Using the tools
-* 1. Install Java 	If you don't have Java already installed it can be downloaded from: [[1]](http://www.java.com/en/download/index.jsp)
+* 1. Install Java 	If you don't have Java already installed it can be downloaded from: [Here](http://www.java.com/en/download/index.jsp)
 * 2. PATH Java 	To test if Java is in your PATH, open Git Bash and type "Java". If it says "unknown command" you will need to add JAVA/bin to your PATH. See here for how: [2]
 * 3. Backup 	It's not strictly necessary to, but usually a good idea to make a backup of your map at this point.
 * 4. Prepare map 	Run prepare_Map.bat in the tools/mapmerge/ directory.
