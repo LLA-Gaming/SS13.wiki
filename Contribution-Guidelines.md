@@ -10,3 +10,17 @@ Not following these guidelines results in the denial of your pull request.
 * **Squash** your commits.
 * Make **seperate** pull requests for seperate features.
 * Name your pull requests **appropriately**.
+
+# Naming Convention
+
+Names should be **descriptive**; Long names are **preferred** over short and undescriptive names.
+
+| Name          | Convention
+|-----------	|-----------
+| Proc      	| LikeThis  
+| Verb      	| like_this 
+| Var       	| like_this 
+| Type      	| like_this 
+| Parameter 	| like_this 
+| Constant  	| LIKE_THIS 
+| Define    	| LIKE_THIS 
