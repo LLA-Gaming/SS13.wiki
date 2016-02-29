@@ -10,6 +10,7 @@ Not following these guidelines results in the denial of your pull request.
 * **Squash** your commits.
 * Make **seperate** pull requests for seperate features.
 * Name your pull requests **appropriately**.
+* Pull requests made < 4 days to the end of the milestone will be moved to the next milestone.
 
 # Naming Convention
 
